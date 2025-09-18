@@ -18,19 +18,22 @@
 
 ## Table of Content
 - [Awesome-LLM ](#awesome-llm-)
+  - [Trending LLM Projects](#trending-llm-projects)
+  - [Table of Content](#table-of-content)
   - [Milestone Papers](#milestone-papers)
   - [Other Papers](#other-papers)
   - [LLM Leaderboard](#llm-leaderboard)
   - [Open LLM](#open-llm)
   - [LLM Data](#llm-data)
-  - [LLM Evaluation](#llm-evaluation)
-  - [LLM Training Framework](#llm-training-frameworks)
+  - [LLM Evaluation:](#llm-evaluation)
+  - [LLM Training Frameworks](#llm-training-frameworks)
   - [LLM Inference](#llm-inference)
   - [LLM Applications](#llm-applications)
   - [LLM Tutorials and Courses](#llm-tutorials-and-courses)
   - [LLM Books](#llm-books)
   - [Great thoughts about LLM](#great-thoughts-about-llm)
   - [Miscellaneous](#miscellaneous)
+  - [Contributing](#contributing)
 
 ## Milestone Papers
 
@@ -412,6 +415,7 @@
 - [Giskard](https://github.com/Giskard-AI/giskard) - Testing & evaluation library for LLM applications, in particular RAGs
 - [LangSmith](https://www.langchain.com/langsmith) - a unified platform from LangChain framework for: evaluation, collaboration HITL (Human In The Loop), logging and monitoring LLM applications.  
 - [Ragas](https://github.com/explodinggradients/ragas) - a framework that helps you evaluate your Retrieval Augmented Generation (RAG) pipelines.
+- [ASQI Engineer](https://github.com/asqi-engineer/asqi-engineer) - comprehensive AI testing framework with best-in-class test packages to evaluate LLM chatbots.
 
 </details>
 
